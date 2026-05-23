@@ -1,0 +1,264 @@
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f4f4;
+    color:#111;
+}
+
+/* Pricing Section */
+
+.pricing-section{
+    width:100%;
+    min-height:100vh;
+    padding:80px 8%;
+}
+
+/* Heading */
+
+.heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.pricing-label{
+    background:white;
+    padding:8px 18px;
+    border-radius:20px;
+    font-size:14px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.heading h1{
+    margin-top:25px;
+    font-size:52px;
+    font-weight:700;
+}
+
+.heading p{
+    margin-top:15px;
+    color:#666;
+    font-size:17px;
+}
+
+/* Toggle Buttons */
+
+.toggle-buttons{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.toggle-buttons button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    cursor:pointer;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.active-btn{
+    background:black !important;
+    color:white;
+}
+
+/* Pricing Container */
+
+.pricing-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+/* Cards */
+
+.card{
+    width:320px;
+    background:white;
+    border-radius:25px;
+    padding:35px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    position:relative;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* Active Card */
+
+.active-card{
+    background:black;
+    color:white;
+    transform:scale(1.05);
+}
+
+.active-card hr{
+    border-color:#444;
+}
+
+.popular-badge{
+    position:absolute;
+    top:25px;
+    right:25px;
+    background:#222;
+    color:white;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* Icons */
+
+.card i{
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+/* Text */
+
+.card h2{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.description{
+    color:#777;
+    margin-bottom:25px;
+    line-height:1.5;
+}
+
+.active-card .description{
+    color:#ccc;
+}
+
+/* Price */
+
+.price{
+    margin-bottom:25px;
+}
+
+.amount{
+    font-size:52px;
+    font-weight:700;
+}
+
+.month{
+    font-size:16px;
+    color:#777;
+}
+
+.active-card .month{
+    color:#ccc;
+}
+
+/* Button */
+
+.subscribe-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:40px;
+    background:#f3f3f3;
+    font-weight:600;
+    cursor:pointer;
+    margin-bottom:25px;
+    transition:0.3s;
+}
+
+.subscribe-btn:hover{
+    background:black;
+    color:white;
+}
+
+.active-subscribe{
+    background:white;
+    color:black;
+}
+
+/* Divider */
+
+hr{
+    border:none;
+    border-top:1px solid #ddd;
+    margin-bottom:25px;
+}
+
+/* Features */
+
+.card h3{
+    margin-bottom:20px;
+}
+
+.card ul{
+    list-style:none;
+}
+
+.card ul li{
+    margin-bottom:18px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:15px;
+}
+
+.card ul li i{
+    font-size:16px;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+    .pricing-container{
+        gap:20px;
+    }
+
+    .card{
+        width:300px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .heading h1{
+        font-size:38px;
+    }
+
+    .heading p{
+        font-size:15px;
+    }
+
+    .pricing-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:100%;
+        max-width:400px;
+    }
+
+    .active-card{
+        transform:scale(1);
+    }
+
+}
